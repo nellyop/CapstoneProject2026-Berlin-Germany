@@ -14,10 +14,10 @@ The texts processing and output generation were done in Jupyter Notebook with Py
 ## Data
 The repository includes the LLM data (generated in October/November 2026) and the human written websites (last accessed November 2026) as excel files and the results as .png.
 
-#### Structure 
+## Structure 
 The data and results are structured in the following way:
 
-##### Data
+#### Data
 - LLM Data (Excel File) with one sheet per model including following columns:
   - temperature
   - reasoning effort
@@ -43,7 +43,7 @@ The data and results are structured in the following way:
   - heatmap_label (to link file to heatmap name)
 
 
-##### Results 
+#### Results 
 - spatial signature (112 LLM KDE maps, 41 human KDE maps)
 - semantic signature
   - LLM (18 cross_perspective_jaccard_index bar charts, 18 cross_perspective_cosine similarity heatmaps, 16 cross_configuration_cosine      similarity heatmaps)
