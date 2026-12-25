@@ -7,15 +7,43 @@ Date: 17.12.2026
 
 ## Description
 The project includes AI generated content about perceptions of the city Berlin from different perspectives. The perspectives as well as different models and configurations are compared with each other regarding semantic and spatial signatures. The same procedure is applied to human written data that was sourced from various websites such as encyclopedias, travel guides and chat forums. 
-In the second step the generated outputs are compared with the human data to reveal their similarities and discrepancies regarding the content of the texts as well as the geographic and named entities. 
+The generated outputs are then compared with the human data to gather insight on their similarities and discrepancies regarding the content of the texts as well as the geographic place names and named entities. 
+
+The texts processing and output generation were done in Jupyter Notebook with Python. 
 
 ## Data
-The repository includes the LLM data (generated in October/November 2026) and the human written websites (last accessed November 2026) as excel files and the results as .png. An additional file links the human sources to its shortend names used in the heatmaps. 
+The repository includes the LLM data (generated in October/November 2026) and the human written websites (last accessed November 2026) as excel files and the results as .png.
 
-#### Output Structure 
-The output are structured in the follwing way:
+#### Structure 
+The data and results are structured in the following way:
 
-Results 
+##### Data
+- LLM Data (Excel File) with one sheet per model including following columns:
+  - temperature
+  - reasoning effort
+  - description
+  - word_count
+  - extracted_places (cleaned and normalised)
+  - place_count (before cleaning/normalisation)
+  - geocoded_places (cleaned and normalised)
+  - num_places (after cleaning/normalisation)
+  - extracted_entities (cleaned and normalised)
+  - entitiy_count
+
+- Human Data
+  - source_file (File Name)
+  - detected_source (Website)
+  - description (in case of long texts split into multiple columns named description_part_2   etc.)
+  - places
+  - normalized_places
+  - geocoded_places
+  - num_places
+  - extracted_entities
+  - entity_count
+  - heatmap_label 
+
+
+##### Results 
 - spatial signature (112 LLM KDE maps, 41 human KDE maps)
 - semantic signature
   - LLM (18 cross_perspective_jaccard_index bar charts, 18 cross_perspective_cosine similarity heatmaps, 16 cross_configuration_cosine      similarity heatmaps)
