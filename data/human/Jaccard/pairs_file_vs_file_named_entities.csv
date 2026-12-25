@@ -1,0 +1,821 @@
+﻿entity_type,item_1,item_2,count_1,count_2,intersection_size,union_size,jaccard
+named_entities_per_file,Britannica_1,Britannica_2,114,91,72,133,0.5413533834586466
+named_entities_per_file,Britannica_1,Britannica_3,114,136,93,157,0.5923566878980892
+named_entities_per_file,Britannica_1,Budgettraveller_1,114,72,5,181,0.027624309392265192
+named_entities_per_file,Britannica_1,Lonely Planet_1,114,44,0,158,0.0
+named_entities_per_file,Britannica_1,Lonely Planet_2,114,32,1,145,0.006896551724137931
+named_entities_per_file,Britannica_1,Reddit_1,114,6,0,120,0.0
+named_entities_per_file,Britannica_1,Reddit_2,114,5,0,119,0.0
+named_entities_per_file,Britannica_1,Reddit_3,114,4,0,118,0.0
+named_entities_per_file,Britannica_1,Reddit_4,114,12,0,126,0.0
+named_entities_per_file,Britannica_1,Reddit_5,114,1,0,115,0.0
+named_entities_per_file,Britannica_1,Reddit_6,114,15,1,128,0.0078125
+named_entities_per_file,Britannica_1,Reddit_7,114,4,0,118,0.0
+named_entities_per_file,Britannica_1,Reddit_8,114,1,0,115,0.0
+named_entities_per_file,Britannica_1,Reddit_9,114,9,0,123,0.0
+named_entities_per_file,Britannica_1,Reddit_10,114,8,0,122,0.0
+named_entities_per_file,Britannica_1,Reddit_11,114,9,0,123,0.0
+named_entities_per_file,Britannica_1,Reddit_12,114,38,0,152,0.0
+named_entities_per_file,Britannica_1,Reddit_13,114,6,0,120,0.0
+named_entities_per_file,Britannica_1,Reddit_14,114,9,0,123,0.0
+named_entities_per_file,Britannica_1,Reddit_15,114,36,1,149,0.006711409395973154
+named_entities_per_file,Britannica_1,Reddit_16,114,5,0,119,0.0
+named_entities_per_file,Britannica_1,Reddit_17,114,14,0,128,0.0
+named_entities_per_file,Britannica_1,Reddit_18,114,7,0,121,0.0
+named_entities_per_file,Britannica_1,Reddit_19,114,2,0,116,0.0
+named_entities_per_file,Britannica_1,Reddit_20,114,10,0,124,0.0
+named_entities_per_file,Britannica_1,Reddit_21,114,30,0,144,0.0
+named_entities_per_file,Britannica_1,Reddit_22,114,4,0,118,0.0
+named_entities_per_file,Britannica_1,Reddit_23,114,2,0,116,0.0
+named_entities_per_file,Britannica_1,Reddit_24,114,22,1,135,0.007407407407407408
+named_entities_per_file,Britannica_1,Reddit_25,114,4,0,118,0.0
+named_entities_per_file,Britannica_1,Tripadvisor_1,114,54,5,163,0.03067484662576687
+named_entities_per_file,Britannica_1,Tripadvisor_2,114,4,1,117,0.008547008547008548
+named_entities_per_file,Britannica_1,Visiting Berlin_1,114,35,2,147,0.013605442176870748
+named_entities_per_file,Britannica_1,Visiting Berlin_2,114,1,0,115,0.0
+named_entities_per_file,Britannica_1,Visiting Berlin_3,114,4,0,118,0.0
+named_entities_per_file,Britannica_1,Visiting Berlin_4,114,33,4,143,0.027972027972027972
+named_entities_per_file,Britannica_1,Wikipedia_1,114,165,12,267,0.0449438202247191
+named_entities_per_file,Britannica_1,Wikitravel_1,114,240,11,343,0.03206997084548105
+named_entities_per_file,Britannica_1,Wikivoyage_1,114,214,6,322,0.018633540372670808
+named_entities_per_file,Britannica_1,YouTube_1,114,5,0,119,0.0
+named_entities_per_file,Britannica_2,Britannica_3,91,136,78,149,0.5234899328859061
+named_entities_per_file,Britannica_2,Budgettraveller_1,91,72,8,155,0.05161290322580645
+named_entities_per_file,Britannica_2,Lonely Planet_1,91,44,1,134,0.007462686567164179
+named_entities_per_file,Britannica_2,Lonely Planet_2,91,32,1,122,0.00819672131147541
+named_entities_per_file,Britannica_2,Reddit_1,91,6,0,97,0.0
+named_entities_per_file,Britannica_2,Reddit_2,91,5,2,94,0.02127659574468085
+named_entities_per_file,Britannica_2,Reddit_3,91,4,1,94,0.010638297872340425
+named_entities_per_file,Britannica_2,Reddit_4,91,12,0,103,0.0
+named_entities_per_file,Britannica_2,Reddit_5,91,1,1,91,0.01098901098901099
+named_entities_per_file,Britannica_2,Reddit_6,91,15,1,105,0.009523809523809525
+named_entities_per_file,Britannica_2,Reddit_7,91,4,2,93,0.021505376344086023
+named_entities_per_file,Britannica_2,Reddit_8,91,1,0,92,0.0
+named_entities_per_file,Britannica_2,Reddit_9,91,9,0,100,0.0
+named_entities_per_file,Britannica_2,Reddit_10,91,8,0,99,0.0
+named_entities_per_file,Britannica_2,Reddit_11,91,9,0,100,0.0
+named_entities_per_file,Britannica_2,Reddit_12,91,38,0,129,0.0
+named_entities_per_file,Britannica_2,Reddit_13,91,6,0,97,0.0
+named_entities_per_file,Britannica_2,Reddit_14,91,9,0,100,0.0
+named_entities_per_file,Britannica_2,Reddit_15,91,36,1,126,0.007936507936507936
+named_entities_per_file,Britannica_2,Reddit_16,91,5,1,95,0.010526315789473684
+named_entities_per_file,Britannica_2,Reddit_17,91,14,0,105,0.0
+named_entities_per_file,Britannica_2,Reddit_18,91,7,2,96,0.020833333333333332
+named_entities_per_file,Britannica_2,Reddit_19,91,2,0,93,0.0
+named_entities_per_file,Britannica_2,Reddit_20,91,10,0,101,0.0
+named_entities_per_file,Britannica_2,Reddit_21,91,30,2,119,0.01680672268907563
+named_entities_per_file,Britannica_2,Reddit_22,91,4,1,94,0.010638297872340425
+named_entities_per_file,Britannica_2,Reddit_23,91,2,1,92,0.010869565217391304
+named_entities_per_file,Britannica_2,Reddit_24,91,22,2,111,0.018018018018018018
+named_entities_per_file,Britannica_2,Reddit_25,91,4,0,95,0.0
+named_entities_per_file,Britannica_2,Tripadvisor_1,91,54,5,140,0.03571428571428571
+named_entities_per_file,Britannica_2,Tripadvisor_2,91,4,1,94,0.010638297872340425
+named_entities_per_file,Britannica_2,Visiting Berlin_1,91,35,3,123,0.024390243902439025
+named_entities_per_file,Britannica_2,Visiting Berlin_2,91,1,0,92,0.0
+named_entities_per_file,Britannica_2,Visiting Berlin_3,91,4,0,95,0.0
+named_entities_per_file,Britannica_2,Visiting Berlin_4,91,33,0,124,0.0
+named_entities_per_file,Britannica_2,Wikipedia_1,91,165,14,242,0.05785123966942149
+named_entities_per_file,Britannica_2,Wikitravel_1,91,240,14,317,0.04416403785488959
+named_entities_per_file,Britannica_2,Wikivoyage_1,91,214,9,296,0.030405405405405407
+named_entities_per_file,Britannica_2,YouTube_1,91,5,0,96,0.0
+named_entities_per_file,Britannica_3,Budgettraveller_1,136,72,8,200,0.04
+named_entities_per_file,Britannica_3,Lonely Planet_1,136,44,2,178,0.011235955056179775
+named_entities_per_file,Britannica_3,Lonely Planet_2,136,32,1,167,0.005988023952095809
+named_entities_per_file,Britannica_3,Reddit_1,136,6,0,142,0.0
+named_entities_per_file,Britannica_3,Reddit_2,136,5,2,139,0.014388489208633094
+named_entities_per_file,Britannica_3,Reddit_3,136,4,1,139,0.007194244604316547
+named_entities_per_file,Britannica_3,Reddit_4,136,12,0,148,0.0
+named_entities_per_file,Britannica_3,Reddit_5,136,1,1,136,0.007352941176470588
+named_entities_per_file,Britannica_3,Reddit_6,136,15,2,149,0.013422818791946308
+named_entities_per_file,Britannica_3,Reddit_7,136,4,2,138,0.014492753623188406
+named_entities_per_file,Britannica_3,Reddit_8,136,1,0,137,0.0
+named_entities_per_file,Britannica_3,Reddit_9,136,9,0,145,0.0
+named_entities_per_file,Britannica_3,Reddit_10,136,8,0,144,0.0
+named_entities_per_file,Britannica_3,Reddit_11,136,9,0,145,0.0
+named_entities_per_file,Britannica_3,Reddit_12,136,38,0,174,0.0
+named_entities_per_file,Britannica_3,Reddit_13,136,6,0,142,0.0
+named_entities_per_file,Britannica_3,Reddit_14,136,9,0,145,0.0
+named_entities_per_file,Britannica_3,Reddit_15,136,36,2,170,0.011764705882352941
+named_entities_per_file,Britannica_3,Reddit_16,136,5,1,140,0.007142857142857143
+named_entities_per_file,Britannica_3,Reddit_17,136,14,0,150,0.0
+named_entities_per_file,Britannica_3,Reddit_18,136,7,2,141,0.014184397163120567
+named_entities_per_file,Britannica_3,Reddit_19,136,2,0,138,0.0
+named_entities_per_file,Britannica_3,Reddit_20,136,10,0,146,0.0
+named_entities_per_file,Britannica_3,Reddit_21,136,30,2,164,0.012195121951219513
+named_entities_per_file,Britannica_3,Reddit_22,136,4,0,140,0.0
+named_entities_per_file,Britannica_3,Reddit_23,136,2,0,138,0.0
+named_entities_per_file,Britannica_3,Reddit_24,136,22,3,155,0.01935483870967742
+named_entities_per_file,Britannica_3,Reddit_25,136,4,0,140,0.0
+named_entities_per_file,Britannica_3,Tripadvisor_1,136,54,7,183,0.03825136612021858
+named_entities_per_file,Britannica_3,Tripadvisor_2,136,4,1,139,0.007194244604316547
+named_entities_per_file,Britannica_3,Visiting Berlin_1,136,35,3,168,0.017857142857142856
+named_entities_per_file,Britannica_3,Visiting Berlin_2,136,1,0,137,0.0
+named_entities_per_file,Britannica_3,Visiting Berlin_3,136,4,0,140,0.0
+named_entities_per_file,Britannica_3,Visiting Berlin_4,136,33,4,165,0.024242424242424242
+named_entities_per_file,Britannica_3,Wikipedia_1,136,165,17,284,0.05985915492957746
+named_entities_per_file,Britannica_3,Wikitravel_1,136,240,23,353,0.06515580736543909
+named_entities_per_file,Britannica_3,Wikivoyage_1,136,214,10,340,0.029411764705882353
+named_entities_per_file,Britannica_3,YouTube_1,136,5,0,141,0.0
+named_entities_per_file,Budgettraveller_1,Lonely Planet_1,72,44,5,111,0.04504504504504504
+named_entities_per_file,Budgettraveller_1,Lonely Planet_2,72,32,1,103,0.009708737864077669
+named_entities_per_file,Budgettraveller_1,Reddit_1,72,6,0,78,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_2,72,5,2,75,0.02666666666666667
+named_entities_per_file,Budgettraveller_1,Reddit_3,72,4,1,75,0.013333333333333334
+named_entities_per_file,Budgettraveller_1,Reddit_4,72,12,0,84,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_5,72,1,1,72,0.013888888888888888
+named_entities_per_file,Budgettraveller_1,Reddit_6,72,15,2,85,0.023529411764705882
+named_entities_per_file,Budgettraveller_1,Reddit_7,72,4,2,74,0.02702702702702703
+named_entities_per_file,Budgettraveller_1,Reddit_8,72,1,0,73,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_9,72,9,0,81,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_10,72,8,0,80,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_11,72,9,1,80,0.0125
+named_entities_per_file,Budgettraveller_1,Reddit_12,72,38,1,109,0.009174311926605505
+named_entities_per_file,Budgettraveller_1,Reddit_13,72,6,0,78,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_14,72,9,0,81,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_15,72,36,4,104,0.038461538461538464
+named_entities_per_file,Budgettraveller_1,Reddit_16,72,5,1,76,0.013157894736842105
+named_entities_per_file,Budgettraveller_1,Reddit_17,72,14,1,85,0.011764705882352941
+named_entities_per_file,Budgettraveller_1,Reddit_18,72,7,2,77,0.025974025974025976
+named_entities_per_file,Budgettraveller_1,Reddit_19,72,2,0,74,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_20,72,10,1,81,0.012345679012345678
+named_entities_per_file,Budgettraveller_1,Reddit_21,72,30,5,97,0.05154639175257732
+named_entities_per_file,Budgettraveller_1,Reddit_22,72,4,0,76,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_23,72,2,0,74,0.0
+named_entities_per_file,Budgettraveller_1,Reddit_24,72,22,2,92,0.021739130434782608
+named_entities_per_file,Budgettraveller_1,Reddit_25,72,4,0,76,0.0
+named_entities_per_file,Budgettraveller_1,Tripadvisor_1,72,54,10,116,0.08620689655172414
+named_entities_per_file,Budgettraveller_1,Tripadvisor_2,72,4,0,76,0.0
+named_entities_per_file,Budgettraveller_1,Visiting Berlin_1,72,35,5,102,0.049019607843137254
+named_entities_per_file,Budgettraveller_1,Visiting Berlin_2,72,1,0,73,0.0
+named_entities_per_file,Budgettraveller_1,Visiting Berlin_3,72,4,1,75,0.013333333333333334
+named_entities_per_file,Budgettraveller_1,Visiting Berlin_4,72,33,3,102,0.029411764705882353
+named_entities_per_file,Budgettraveller_1,Wikipedia_1,72,165,7,230,0.030434782608695653
+named_entities_per_file,Budgettraveller_1,Wikitravel_1,72,240,13,299,0.043478260869565216
+named_entities_per_file,Budgettraveller_1,Wikivoyage_1,72,214,7,279,0.025089605734767026
+named_entities_per_file,Budgettraveller_1,YouTube_1,72,5,0,77,0.0
+named_entities_per_file,Lonely Planet_1,Lonely Planet_2,44,32,1,75,0.013333333333333334
+named_entities_per_file,Lonely Planet_1,Reddit_1,44,6,0,50,0.0
+named_entities_per_file,Lonely Planet_1,Reddit_2,44,5,1,48,0.020833333333333332
+named_entities_per_file,Lonely Planet_1,Reddit_3,44,4,1,47,0.02127659574468085
+named_entities_per_file,Lonely Planet_1,Reddit_4,44,12,0,56,0.0
+named_entities_per_file,Lonely Planet_1,Reddit_5,44,1,1,44,0.022727272727272728
+named_entities_per_file,Lonely Planet_1,Reddit_6,44,15,2,57,0.03508771929824561
+named_entities_per_file,Lonely Planet_1,Reddit_7,44,4,1,47,0.02127659574468085
+named_entities_per_file,Lonely Planet_1,Reddit_8,44,1,0,45,0.0
+named_entities_per_file,Lonely Planet_1,Reddit_9,44,9,0,53,0.0
+named_entities_per_file,Lonely Planet_1,Reddit_10,44,8,0,52,0.0
+named_entities_per_file,Lonely Planet_1,Reddit_11,44,9,1,52,0.019230769230769232
+named_entities_per_file,Lonely Planet_1,Reddit_12,44,38,2,80,0.025
+named_entities_per_file,Lonely Planet_1,Reddit_13,44,6,2,48,0.041666666666666664
+named_entities_per_file,Lonely Planet_1,Reddit_14,44,9,1,52,0.019230769230769232
+named_entities_per_file,Lonely Planet_1,Reddit_15,44,36,1,79,0.012658227848101266
+named_entities_per_file,Lonely Planet_1,Reddit_16,44,5,2,47,0.0425531914893617
+named_entities_per_file,Lonely Planet_1,Reddit_17,44,14,1,57,0.017543859649122806
+named_entities_per_file,Lonely Planet_1,Reddit_18,44,7,1,50,0.02
+named_entities_per_file,Lonely Planet_1,Reddit_19,44,2,0,46,0.0
+named_entities_per_file,Lonely Planet_1,Reddit_20,44,10,1,53,0.018867924528301886
+named_entities_per_file,Lonely Planet_1,Reddit_21,44,30,5,69,0.07246376811594203
+named_entities_per_file,Lonely Planet_1,Reddit_22,44,4,0,48,0.0
+named_entities_per_file,Lonely Planet_1,Reddit_23,44,2,0,46,0.0
+named_entities_per_file,Lonely Planet_1,Reddit_24,44,22,2,64,0.03125
+named_entities_per_file,Lonely Planet_1,Reddit_25,44,4,0,48,0.0
+named_entities_per_file,Lonely Planet_1,Tripadvisor_1,44,54,9,89,0.10112359550561797
+named_entities_per_file,Lonely Planet_1,Tripadvisor_2,44,4,1,47,0.02127659574468085
+named_entities_per_file,Lonely Planet_1,Visiting Berlin_1,44,35,7,72,0.09722222222222222
+named_entities_per_file,Lonely Planet_1,Visiting Berlin_2,44,1,0,45,0.0
+named_entities_per_file,Lonely Planet_1,Visiting Berlin_3,44,4,1,47,0.02127659574468085
+named_entities_per_file,Lonely Planet_1,Visiting Berlin_4,44,33,5,72,0.06944444444444445
+named_entities_per_file,Lonely Planet_1,Wikipedia_1,44,165,10,199,0.05025125628140704
+named_entities_per_file,Lonely Planet_1,Wikitravel_1,44,240,12,272,0.04411764705882353
+named_entities_per_file,Lonely Planet_1,Wikivoyage_1,44,214,4,254,0.015748031496062992
+named_entities_per_file,Lonely Planet_1,YouTube_1,44,5,0,49,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_1,32,6,0,38,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_2,32,5,0,37,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_3,32,4,0,36,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_4,32,12,0,44,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_5,32,1,0,33,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_6,32,15,0,47,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_7,32,4,0,36,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_8,32,1,0,33,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_9,32,9,0,41,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_10,32,8,0,40,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_11,32,9,2,39,0.05128205128205128
+named_entities_per_file,Lonely Planet_2,Reddit_12,32,38,0,70,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_13,32,6,0,38,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_14,32,9,0,41,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_15,32,36,0,68,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_16,32,5,0,37,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_17,32,14,0,46,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_18,32,7,0,39,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_19,32,2,0,34,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_20,32,10,0,42,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_21,32,30,0,62,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_22,32,4,0,36,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_23,32,2,0,34,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_24,32,22,0,54,0.0
+named_entities_per_file,Lonely Planet_2,Reddit_25,32,4,0,36,0.0
+named_entities_per_file,Lonely Planet_2,Tripadvisor_1,32,54,3,83,0.03614457831325301
+named_entities_per_file,Lonely Planet_2,Tripadvisor_2,32,4,1,35,0.02857142857142857
+named_entities_per_file,Lonely Planet_2,Visiting Berlin_1,32,35,1,66,0.015151515151515152
+named_entities_per_file,Lonely Planet_2,Visiting Berlin_2,32,1,0,33,0.0
+named_entities_per_file,Lonely Planet_2,Visiting Berlin_3,32,4,0,36,0.0
+named_entities_per_file,Lonely Planet_2,Visiting Berlin_4,32,33,1,64,0.015625
+named_entities_per_file,Lonely Planet_2,Wikipedia_1,32,165,2,195,0.010256410256410256
+named_entities_per_file,Lonely Planet_2,Wikitravel_1,32,240,2,270,0.007407407407407408
+named_entities_per_file,Lonely Planet_2,Wikivoyage_1,32,214,1,245,0.004081632653061225
+named_entities_per_file,Lonely Planet_2,YouTube_1,32,5,0,37,0.0
+named_entities_per_file,Reddit_1,Reddit_2,6,5,0,11,0.0
+named_entities_per_file,Reddit_1,Reddit_3,6,4,0,10,0.0
+named_entities_per_file,Reddit_1,Reddit_4,6,12,0,18,0.0
+named_entities_per_file,Reddit_1,Reddit_5,6,1,0,7,0.0
+named_entities_per_file,Reddit_1,Reddit_6,6,15,0,21,0.0
+named_entities_per_file,Reddit_1,Reddit_7,6,4,0,10,0.0
+named_entities_per_file,Reddit_1,Reddit_8,6,1,0,7,0.0
+named_entities_per_file,Reddit_1,Reddit_9,6,9,0,15,0.0
+named_entities_per_file,Reddit_1,Reddit_10,6,8,0,14,0.0
+named_entities_per_file,Reddit_1,Reddit_11,6,9,0,15,0.0
+named_entities_per_file,Reddit_1,Reddit_12,6,38,0,44,0.0
+named_entities_per_file,Reddit_1,Reddit_13,6,6,0,12,0.0
+named_entities_per_file,Reddit_1,Reddit_14,6,9,0,15,0.0
+named_entities_per_file,Reddit_1,Reddit_15,6,36,0,42,0.0
+named_entities_per_file,Reddit_1,Reddit_16,6,5,0,11,0.0
+named_entities_per_file,Reddit_1,Reddit_17,6,14,0,20,0.0
+named_entities_per_file,Reddit_1,Reddit_18,6,7,0,13,0.0
+named_entities_per_file,Reddit_1,Reddit_19,6,2,0,8,0.0
+named_entities_per_file,Reddit_1,Reddit_20,6,10,0,16,0.0
+named_entities_per_file,Reddit_1,Reddit_21,6,30,0,36,0.0
+named_entities_per_file,Reddit_1,Reddit_22,6,4,0,10,0.0
+named_entities_per_file,Reddit_1,Reddit_23,6,2,0,8,0.0
+named_entities_per_file,Reddit_1,Reddit_24,6,22,0,28,0.0
+named_entities_per_file,Reddit_1,Reddit_25,6,4,0,10,0.0
+named_entities_per_file,Reddit_1,Tripadvisor_1,6,54,0,60,0.0
+named_entities_per_file,Reddit_1,Tripadvisor_2,6,4,0,10,0.0
+named_entities_per_file,Reddit_1,Visiting Berlin_1,6,35,0,41,0.0
+named_entities_per_file,Reddit_1,Visiting Berlin_2,6,1,0,7,0.0
+named_entities_per_file,Reddit_1,Visiting Berlin_3,6,4,0,10,0.0
+named_entities_per_file,Reddit_1,Visiting Berlin_4,6,33,0,39,0.0
+named_entities_per_file,Reddit_1,Wikipedia_1,6,165,0,171,0.0
+named_entities_per_file,Reddit_1,Wikitravel_1,6,240,0,246,0.0
+named_entities_per_file,Reddit_1,Wikivoyage_1,6,214,0,220,0.0
+named_entities_per_file,Reddit_1,YouTube_1,6,5,0,11,0.0
+named_entities_per_file,Reddit_2,Reddit_3,5,4,1,8,0.125
+named_entities_per_file,Reddit_2,Reddit_4,5,12,0,17,0.0
+named_entities_per_file,Reddit_2,Reddit_5,5,1,1,5,0.2
+named_entities_per_file,Reddit_2,Reddit_6,5,15,1,19,0.05263157894736842
+named_entities_per_file,Reddit_2,Reddit_7,5,4,2,7,0.2857142857142857
+named_entities_per_file,Reddit_2,Reddit_8,5,1,0,6,0.0
+named_entities_per_file,Reddit_2,Reddit_9,5,9,0,14,0.0
+named_entities_per_file,Reddit_2,Reddit_10,5,8,0,13,0.0
+named_entities_per_file,Reddit_2,Reddit_11,5,9,0,14,0.0
+named_entities_per_file,Reddit_2,Reddit_12,5,38,0,43,0.0
+named_entities_per_file,Reddit_2,Reddit_13,5,6,0,11,0.0
+named_entities_per_file,Reddit_2,Reddit_14,5,9,0,14,0.0
+named_entities_per_file,Reddit_2,Reddit_15,5,36,0,41,0.0
+named_entities_per_file,Reddit_2,Reddit_16,5,5,1,9,0.1111111111111111
+named_entities_per_file,Reddit_2,Reddit_17,5,14,0,19,0.0
+named_entities_per_file,Reddit_2,Reddit_18,5,7,3,9,0.3333333333333333
+named_entities_per_file,Reddit_2,Reddit_19,5,2,0,7,0.0
+named_entities_per_file,Reddit_2,Reddit_20,5,10,0,15,0.0
+named_entities_per_file,Reddit_2,Reddit_21,5,30,2,33,0.06060606060606061
+named_entities_per_file,Reddit_2,Reddit_22,5,4,0,9,0.0
+named_entities_per_file,Reddit_2,Reddit_23,5,2,0,7,0.0
+named_entities_per_file,Reddit_2,Reddit_24,5,22,3,24,0.125
+named_entities_per_file,Reddit_2,Reddit_25,5,4,0,9,0.0
+named_entities_per_file,Reddit_2,Tripadvisor_1,5,54,2,57,0.03508771929824561
+named_entities_per_file,Reddit_2,Tripadvisor_2,5,4,0,9,0.0
+named_entities_per_file,Reddit_2,Visiting Berlin_1,5,35,1,39,0.02564102564102564
+named_entities_per_file,Reddit_2,Visiting Berlin_2,5,1,0,6,0.0
+named_entities_per_file,Reddit_2,Visiting Berlin_3,5,4,0,9,0.0
+named_entities_per_file,Reddit_2,Visiting Berlin_4,5,33,0,38,0.0
+named_entities_per_file,Reddit_2,Wikipedia_1,5,165,2,168,0.011904761904761904
+named_entities_per_file,Reddit_2,Wikitravel_1,5,240,3,242,0.012396694214876033
+named_entities_per_file,Reddit_2,Wikivoyage_1,5,214,3,216,0.013888888888888888
+named_entities_per_file,Reddit_2,YouTube_1,5,5,0,10,0.0
+named_entities_per_file,Reddit_3,Reddit_4,4,12,0,16,0.0
+named_entities_per_file,Reddit_3,Reddit_5,4,1,1,4,0.25
+named_entities_per_file,Reddit_3,Reddit_6,4,15,0,19,0.0
+named_entities_per_file,Reddit_3,Reddit_7,4,4,1,7,0.14285714285714285
+named_entities_per_file,Reddit_3,Reddit_8,4,1,0,5,0.0
+named_entities_per_file,Reddit_3,Reddit_9,4,9,0,13,0.0
+named_entities_per_file,Reddit_3,Reddit_10,4,8,0,12,0.0
+named_entities_per_file,Reddit_3,Reddit_11,4,9,0,13,0.0
+named_entities_per_file,Reddit_3,Reddit_12,4,38,0,42,0.0
+named_entities_per_file,Reddit_3,Reddit_13,4,6,0,10,0.0
+named_entities_per_file,Reddit_3,Reddit_14,4,9,0,13,0.0
+named_entities_per_file,Reddit_3,Reddit_15,4,36,0,40,0.0
+named_entities_per_file,Reddit_3,Reddit_16,4,5,1,8,0.125
+named_entities_per_file,Reddit_3,Reddit_17,4,14,0,18,0.0
+named_entities_per_file,Reddit_3,Reddit_18,4,7,1,10,0.1
+named_entities_per_file,Reddit_3,Reddit_19,4,2,0,6,0.0
+named_entities_per_file,Reddit_3,Reddit_20,4,10,0,14,0.0
+named_entities_per_file,Reddit_3,Reddit_21,4,30,1,33,0.030303030303030304
+named_entities_per_file,Reddit_3,Reddit_22,4,4,0,8,0.0
+named_entities_per_file,Reddit_3,Reddit_23,4,2,0,6,0.0
+named_entities_per_file,Reddit_3,Reddit_24,4,22,1,25,0.04
+named_entities_per_file,Reddit_3,Reddit_25,4,4,0,8,0.0
+named_entities_per_file,Reddit_3,Tripadvisor_1,4,54,1,57,0.017543859649122806
+named_entities_per_file,Reddit_3,Tripadvisor_2,4,4,0,8,0.0
+named_entities_per_file,Reddit_3,Visiting Berlin_1,4,35,1,38,0.02631578947368421
+named_entities_per_file,Reddit_3,Visiting Berlin_2,4,1,0,5,0.0
+named_entities_per_file,Reddit_3,Visiting Berlin_3,4,4,0,8,0.0
+named_entities_per_file,Reddit_3,Visiting Berlin_4,4,33,0,37,0.0
+named_entities_per_file,Reddit_3,Wikipedia_1,4,165,1,168,0.005952380952380952
+named_entities_per_file,Reddit_3,Wikitravel_1,4,240,1,243,0.00411522633744856
+named_entities_per_file,Reddit_3,Wikivoyage_1,4,214,1,217,0.004608294930875576
+named_entities_per_file,Reddit_3,YouTube_1,4,5,0,9,0.0
+named_entities_per_file,Reddit_4,Reddit_5,12,1,0,13,0.0
+named_entities_per_file,Reddit_4,Reddit_6,12,15,0,27,0.0
+named_entities_per_file,Reddit_4,Reddit_7,12,4,0,16,0.0
+named_entities_per_file,Reddit_4,Reddit_8,12,1,0,13,0.0
+named_entities_per_file,Reddit_4,Reddit_9,12,9,0,21,0.0
+named_entities_per_file,Reddit_4,Reddit_10,12,8,0,20,0.0
+named_entities_per_file,Reddit_4,Reddit_11,12,9,0,21,0.0
+named_entities_per_file,Reddit_4,Reddit_12,12,38,1,49,0.02040816326530612
+named_entities_per_file,Reddit_4,Reddit_13,12,6,0,18,0.0
+named_entities_per_file,Reddit_4,Reddit_14,12,9,0,21,0.0
+named_entities_per_file,Reddit_4,Reddit_15,12,36,0,48,0.0
+named_entities_per_file,Reddit_4,Reddit_16,12,5,0,17,0.0
+named_entities_per_file,Reddit_4,Reddit_17,12,14,0,26,0.0
+named_entities_per_file,Reddit_4,Reddit_18,12,7,0,19,0.0
+named_entities_per_file,Reddit_4,Reddit_19,12,2,0,14,0.0
+named_entities_per_file,Reddit_4,Reddit_20,12,10,0,22,0.0
+named_entities_per_file,Reddit_4,Reddit_21,12,30,0,42,0.0
+named_entities_per_file,Reddit_4,Reddit_22,12,4,0,16,0.0
+named_entities_per_file,Reddit_4,Reddit_23,12,2,0,14,0.0
+named_entities_per_file,Reddit_4,Reddit_24,12,22,0,34,0.0
+named_entities_per_file,Reddit_4,Reddit_25,12,4,0,16,0.0
+named_entities_per_file,Reddit_4,Tripadvisor_1,12,54,0,66,0.0
+named_entities_per_file,Reddit_4,Tripadvisor_2,12,4,0,16,0.0
+named_entities_per_file,Reddit_4,Visiting Berlin_1,12,35,0,47,0.0
+named_entities_per_file,Reddit_4,Visiting Berlin_2,12,1,0,13,0.0
+named_entities_per_file,Reddit_4,Visiting Berlin_3,12,4,0,16,0.0
+named_entities_per_file,Reddit_4,Visiting Berlin_4,12,33,0,45,0.0
+named_entities_per_file,Reddit_4,Wikipedia_1,12,165,0,177,0.0
+named_entities_per_file,Reddit_4,Wikitravel_1,12,240,0,252,0.0
+named_entities_per_file,Reddit_4,Wikivoyage_1,12,214,0,226,0.0
+named_entities_per_file,Reddit_4,YouTube_1,12,5,0,17,0.0
+named_entities_per_file,Reddit_5,Reddit_6,1,15,0,16,0.0
+named_entities_per_file,Reddit_5,Reddit_7,1,4,1,4,0.25
+named_entities_per_file,Reddit_5,Reddit_8,1,1,0,2,0.0
+named_entities_per_file,Reddit_5,Reddit_9,1,9,0,10,0.0
+named_entities_per_file,Reddit_5,Reddit_10,1,8,0,9,0.0
+named_entities_per_file,Reddit_5,Reddit_11,1,9,0,10,0.0
+named_entities_per_file,Reddit_5,Reddit_12,1,38,0,39,0.0
+named_entities_per_file,Reddit_5,Reddit_13,1,6,0,7,0.0
+named_entities_per_file,Reddit_5,Reddit_14,1,9,0,10,0.0
+named_entities_per_file,Reddit_5,Reddit_15,1,36,0,37,0.0
+named_entities_per_file,Reddit_5,Reddit_16,1,5,1,5,0.2
+named_entities_per_file,Reddit_5,Reddit_17,1,14,0,15,0.0
+named_entities_per_file,Reddit_5,Reddit_18,1,7,1,7,0.14285714285714285
+named_entities_per_file,Reddit_5,Reddit_19,1,2,0,3,0.0
+named_entities_per_file,Reddit_5,Reddit_20,1,10,0,11,0.0
+named_entities_per_file,Reddit_5,Reddit_21,1,30,1,30,0.03333333333333333
+named_entities_per_file,Reddit_5,Reddit_22,1,4,0,5,0.0
+named_entities_per_file,Reddit_5,Reddit_23,1,2,0,3,0.0
+named_entities_per_file,Reddit_5,Reddit_24,1,22,1,22,0.045454545454545456
+named_entities_per_file,Reddit_5,Reddit_25,1,4,0,5,0.0
+named_entities_per_file,Reddit_5,Tripadvisor_1,1,54,1,54,0.018518518518518517
+named_entities_per_file,Reddit_5,Tripadvisor_2,1,4,0,5,0.0
+named_entities_per_file,Reddit_5,Visiting Berlin_1,1,35,1,35,0.02857142857142857
+named_entities_per_file,Reddit_5,Visiting Berlin_2,1,1,0,2,0.0
+named_entities_per_file,Reddit_5,Visiting Berlin_3,1,4,0,5,0.0
+named_entities_per_file,Reddit_5,Visiting Berlin_4,1,33,0,34,0.0
+named_entities_per_file,Reddit_5,Wikipedia_1,1,165,1,165,0.006060606060606061
+named_entities_per_file,Reddit_5,Wikitravel_1,1,240,1,240,0.004166666666666667
+named_entities_per_file,Reddit_5,Wikivoyage_1,1,214,1,214,0.004672897196261682
+named_entities_per_file,Reddit_5,YouTube_1,1,5,0,6,0.0
+named_entities_per_file,Reddit_6,Reddit_7,15,4,1,18,0.05555555555555555
+named_entities_per_file,Reddit_6,Reddit_8,15,1,0,16,0.0
+named_entities_per_file,Reddit_6,Reddit_9,15,9,0,24,0.0
+named_entities_per_file,Reddit_6,Reddit_10,15,8,0,23,0.0
+named_entities_per_file,Reddit_6,Reddit_11,15,9,1,23,0.043478260869565216
+named_entities_per_file,Reddit_6,Reddit_12,15,38,1,52,0.019230769230769232
+named_entities_per_file,Reddit_6,Reddit_13,15,6,0,21,0.0
+named_entities_per_file,Reddit_6,Reddit_14,15,9,0,24,0.0
+named_entities_per_file,Reddit_6,Reddit_15,15,36,0,51,0.0
+named_entities_per_file,Reddit_6,Reddit_16,15,5,1,19,0.05263157894736842
+named_entities_per_file,Reddit_6,Reddit_17,15,14,0,29,0.0
+named_entities_per_file,Reddit_6,Reddit_18,15,7,1,21,0.047619047619047616
+named_entities_per_file,Reddit_6,Reddit_19,15,2,0,17,0.0
+named_entities_per_file,Reddit_6,Reddit_20,15,10,1,24,0.041666666666666664
+named_entities_per_file,Reddit_6,Reddit_21,15,30,2,43,0.046511627906976744
+named_entities_per_file,Reddit_6,Reddit_22,15,4,0,19,0.0
+named_entities_per_file,Reddit_6,Reddit_23,15,2,0,17,0.0
+named_entities_per_file,Reddit_6,Reddit_24,15,22,1,36,0.027777777777777776
+named_entities_per_file,Reddit_6,Reddit_25,15,4,0,19,0.0
+named_entities_per_file,Reddit_6,Tripadvisor_1,15,54,3,66,0.045454545454545456
+named_entities_per_file,Reddit_6,Tripadvisor_2,15,4,1,18,0.05555555555555555
+named_entities_per_file,Reddit_6,Visiting Berlin_1,15,35,0,50,0.0
+named_entities_per_file,Reddit_6,Visiting Berlin_2,15,1,0,16,0.0
+named_entities_per_file,Reddit_6,Visiting Berlin_3,15,4,1,18,0.05555555555555555
+named_entities_per_file,Reddit_6,Visiting Berlin_4,15,33,0,48,0.0
+named_entities_per_file,Reddit_6,Wikipedia_1,15,165,2,178,0.011235955056179775
+named_entities_per_file,Reddit_6,Wikitravel_1,15,240,4,251,0.01593625498007968
+named_entities_per_file,Reddit_6,Wikivoyage_1,15,214,1,228,0.0043859649122807015
+named_entities_per_file,Reddit_6,YouTube_1,15,5,0,20,0.0
+named_entities_per_file,Reddit_7,Reddit_8,4,1,0,5,0.0
+named_entities_per_file,Reddit_7,Reddit_9,4,9,0,13,0.0
+named_entities_per_file,Reddit_7,Reddit_10,4,8,0,12,0.0
+named_entities_per_file,Reddit_7,Reddit_11,4,9,0,13,0.0
+named_entities_per_file,Reddit_7,Reddit_12,4,38,0,42,0.0
+named_entities_per_file,Reddit_7,Reddit_13,4,6,0,10,0.0
+named_entities_per_file,Reddit_7,Reddit_14,4,9,0,13,0.0
+named_entities_per_file,Reddit_7,Reddit_15,4,36,0,40,0.0
+named_entities_per_file,Reddit_7,Reddit_16,4,5,1,8,0.125
+named_entities_per_file,Reddit_7,Reddit_17,4,14,0,18,0.0
+named_entities_per_file,Reddit_7,Reddit_18,4,7,2,9,0.2222222222222222
+named_entities_per_file,Reddit_7,Reddit_19,4,2,0,6,0.0
+named_entities_per_file,Reddit_7,Reddit_20,4,10,0,14,0.0
+named_entities_per_file,Reddit_7,Reddit_21,4,30,2,32,0.0625
+named_entities_per_file,Reddit_7,Reddit_22,4,4,0,8,0.0
+named_entities_per_file,Reddit_7,Reddit_23,4,2,0,6,0.0
+named_entities_per_file,Reddit_7,Reddit_24,4,22,2,24,0.08333333333333333
+named_entities_per_file,Reddit_7,Reddit_25,4,4,0,8,0.0
+named_entities_per_file,Reddit_7,Tripadvisor_1,4,54,2,56,0.03571428571428571
+named_entities_per_file,Reddit_7,Tripadvisor_2,4,4,0,8,0.0
+named_entities_per_file,Reddit_7,Visiting Berlin_1,4,35,1,38,0.02631578947368421
+named_entities_per_file,Reddit_7,Visiting Berlin_2,4,1,0,5,0.0
+named_entities_per_file,Reddit_7,Visiting Berlin_3,4,4,0,8,0.0
+named_entities_per_file,Reddit_7,Visiting Berlin_4,4,33,0,37,0.0
+named_entities_per_file,Reddit_7,Wikipedia_1,4,165,2,167,0.011976047904191617
+named_entities_per_file,Reddit_7,Wikitravel_1,4,240,2,242,0.008264462809917356
+named_entities_per_file,Reddit_7,Wikivoyage_1,4,214,2,216,0.009259259259259259
+named_entities_per_file,Reddit_7,YouTube_1,4,5,0,9,0.0
+named_entities_per_file,Reddit_8,Reddit_9,1,9,0,10,0.0
+named_entities_per_file,Reddit_8,Reddit_10,1,8,0,9,0.0
+named_entities_per_file,Reddit_8,Reddit_11,1,9,0,10,0.0
+named_entities_per_file,Reddit_8,Reddit_12,1,38,0,39,0.0
+named_entities_per_file,Reddit_8,Reddit_13,1,6,0,7,0.0
+named_entities_per_file,Reddit_8,Reddit_14,1,9,0,10,0.0
+named_entities_per_file,Reddit_8,Reddit_15,1,36,0,37,0.0
+named_entities_per_file,Reddit_8,Reddit_16,1,5,0,6,0.0
+named_entities_per_file,Reddit_8,Reddit_17,1,14,0,15,0.0
+named_entities_per_file,Reddit_8,Reddit_18,1,7,0,8,0.0
+named_entities_per_file,Reddit_8,Reddit_19,1,2,0,3,0.0
+named_entities_per_file,Reddit_8,Reddit_20,1,10,0,11,0.0
+named_entities_per_file,Reddit_8,Reddit_21,1,30,0,31,0.0
+named_entities_per_file,Reddit_8,Reddit_22,1,4,0,5,0.0
+named_entities_per_file,Reddit_8,Reddit_23,1,2,0,3,0.0
+named_entities_per_file,Reddit_8,Reddit_24,1,22,0,23,0.0
+named_entities_per_file,Reddit_8,Reddit_25,1,4,0,5,0.0
+named_entities_per_file,Reddit_8,Tripadvisor_1,1,54,0,55,0.0
+named_entities_per_file,Reddit_8,Tripadvisor_2,1,4,0,5,0.0
+named_entities_per_file,Reddit_8,Visiting Berlin_1,1,35,0,36,0.0
+named_entities_per_file,Reddit_8,Visiting Berlin_2,1,1,0,2,0.0
+named_entities_per_file,Reddit_8,Visiting Berlin_3,1,4,0,5,0.0
+named_entities_per_file,Reddit_8,Visiting Berlin_4,1,33,0,34,0.0
+named_entities_per_file,Reddit_8,Wikipedia_1,1,165,0,166,0.0
+named_entities_per_file,Reddit_8,Wikitravel_1,1,240,0,241,0.0
+named_entities_per_file,Reddit_8,Wikivoyage_1,1,214,0,215,0.0
+named_entities_per_file,Reddit_8,YouTube_1,1,5,0,6,0.0
+named_entities_per_file,Reddit_9,Reddit_10,9,8,0,17,0.0
+named_entities_per_file,Reddit_9,Reddit_11,9,9,0,18,0.0
+named_entities_per_file,Reddit_9,Reddit_12,9,38,0,47,0.0
+named_entities_per_file,Reddit_9,Reddit_13,9,6,0,15,0.0
+named_entities_per_file,Reddit_9,Reddit_14,9,9,0,18,0.0
+named_entities_per_file,Reddit_9,Reddit_15,9,36,0,45,0.0
+named_entities_per_file,Reddit_9,Reddit_16,9,5,0,14,0.0
+named_entities_per_file,Reddit_9,Reddit_17,9,14,0,23,0.0
+named_entities_per_file,Reddit_9,Reddit_18,9,7,0,16,0.0
+named_entities_per_file,Reddit_9,Reddit_19,9,2,0,11,0.0
+named_entities_per_file,Reddit_9,Reddit_20,9,10,0,19,0.0
+named_entities_per_file,Reddit_9,Reddit_21,9,30,0,39,0.0
+named_entities_per_file,Reddit_9,Reddit_22,9,4,0,13,0.0
+named_entities_per_file,Reddit_9,Reddit_23,9,2,0,11,0.0
+named_entities_per_file,Reddit_9,Reddit_24,9,22,0,31,0.0
+named_entities_per_file,Reddit_9,Reddit_25,9,4,0,13,0.0
+named_entities_per_file,Reddit_9,Tripadvisor_1,9,54,0,63,0.0
+named_entities_per_file,Reddit_9,Tripadvisor_2,9,4,0,13,0.0
+named_entities_per_file,Reddit_9,Visiting Berlin_1,9,35,0,44,0.0
+named_entities_per_file,Reddit_9,Visiting Berlin_2,9,1,0,10,0.0
+named_entities_per_file,Reddit_9,Visiting Berlin_3,9,4,0,13,0.0
+named_entities_per_file,Reddit_9,Visiting Berlin_4,9,33,0,42,0.0
+named_entities_per_file,Reddit_9,Wikipedia_1,9,165,0,174,0.0
+named_entities_per_file,Reddit_9,Wikitravel_1,9,240,0,249,0.0
+named_entities_per_file,Reddit_9,Wikivoyage_1,9,214,0,223,0.0
+named_entities_per_file,Reddit_9,YouTube_1,9,5,0,14,0.0
+named_entities_per_file,Reddit_10,Reddit_11,8,9,0,17,0.0
+named_entities_per_file,Reddit_10,Reddit_12,8,38,0,46,0.0
+named_entities_per_file,Reddit_10,Reddit_13,8,6,0,14,0.0
+named_entities_per_file,Reddit_10,Reddit_14,8,9,0,17,0.0
+named_entities_per_file,Reddit_10,Reddit_15,8,36,0,44,0.0
+named_entities_per_file,Reddit_10,Reddit_16,8,5,0,13,0.0
+named_entities_per_file,Reddit_10,Reddit_17,8,14,0,22,0.0
+named_entities_per_file,Reddit_10,Reddit_18,8,7,0,15,0.0
+named_entities_per_file,Reddit_10,Reddit_19,8,2,0,10,0.0
+named_entities_per_file,Reddit_10,Reddit_20,8,10,0,18,0.0
+named_entities_per_file,Reddit_10,Reddit_21,8,30,0,38,0.0
+named_entities_per_file,Reddit_10,Reddit_22,8,4,0,12,0.0
+named_entities_per_file,Reddit_10,Reddit_23,8,2,0,10,0.0
+named_entities_per_file,Reddit_10,Reddit_24,8,22,0,30,0.0
+named_entities_per_file,Reddit_10,Reddit_25,8,4,1,11,0.09090909090909091
+named_entities_per_file,Reddit_10,Tripadvisor_1,8,54,0,62,0.0
+named_entities_per_file,Reddit_10,Tripadvisor_2,8,4,0,12,0.0
+named_entities_per_file,Reddit_10,Visiting Berlin_1,8,35,0,43,0.0
+named_entities_per_file,Reddit_10,Visiting Berlin_2,8,1,0,9,0.0
+named_entities_per_file,Reddit_10,Visiting Berlin_3,8,4,0,12,0.0
+named_entities_per_file,Reddit_10,Visiting Berlin_4,8,33,0,41,0.0
+named_entities_per_file,Reddit_10,Wikipedia_1,8,165,0,173,0.0
+named_entities_per_file,Reddit_10,Wikitravel_1,8,240,0,248,0.0
+named_entities_per_file,Reddit_10,Wikivoyage_1,8,214,0,222,0.0
+named_entities_per_file,Reddit_10,YouTube_1,8,5,0,13,0.0
+named_entities_per_file,Reddit_11,Reddit_12,9,38,1,46,0.021739130434782608
+named_entities_per_file,Reddit_11,Reddit_13,9,6,0,15,0.0
+named_entities_per_file,Reddit_11,Reddit_14,9,9,0,18,0.0
+named_entities_per_file,Reddit_11,Reddit_15,9,36,0,45,0.0
+named_entities_per_file,Reddit_11,Reddit_16,9,5,1,13,0.07692307692307693
+named_entities_per_file,Reddit_11,Reddit_17,9,14,0,23,0.0
+named_entities_per_file,Reddit_11,Reddit_18,9,7,0,16,0.0
+named_entities_per_file,Reddit_11,Reddit_19,9,2,0,11,0.0
+named_entities_per_file,Reddit_11,Reddit_20,9,10,1,18,0.05555555555555555
+named_entities_per_file,Reddit_11,Reddit_21,9,30,0,39,0.0
+named_entities_per_file,Reddit_11,Reddit_22,9,4,0,13,0.0
+named_entities_per_file,Reddit_11,Reddit_23,9,2,0,11,0.0
+named_entities_per_file,Reddit_11,Reddit_24,9,22,0,31,0.0
+named_entities_per_file,Reddit_11,Reddit_25,9,4,0,13,0.0
+named_entities_per_file,Reddit_11,Tripadvisor_1,9,54,1,62,0.016129032258064516
+named_entities_per_file,Reddit_11,Tripadvisor_2,9,4,1,12,0.08333333333333333
+named_entities_per_file,Reddit_11,Visiting Berlin_1,9,35,0,44,0.0
+named_entities_per_file,Reddit_11,Visiting Berlin_2,9,1,0,10,0.0
+named_entities_per_file,Reddit_11,Visiting Berlin_3,9,4,1,12,0.08333333333333333
+named_entities_per_file,Reddit_11,Visiting Berlin_4,9,33,0,42,0.0
+named_entities_per_file,Reddit_11,Wikipedia_1,9,165,2,172,0.011627906976744186
+named_entities_per_file,Reddit_11,Wikitravel_1,9,240,1,248,0.004032258064516129
+named_entities_per_file,Reddit_11,Wikivoyage_1,9,214,0,223,0.0
+named_entities_per_file,Reddit_11,YouTube_1,9,5,0,14,0.0
+named_entities_per_file,Reddit_12,Reddit_13,38,6,2,42,0.047619047619047616
+named_entities_per_file,Reddit_12,Reddit_14,38,9,0,47,0.0
+named_entities_per_file,Reddit_12,Reddit_15,38,36,0,74,0.0
+named_entities_per_file,Reddit_12,Reddit_16,38,5,1,42,0.023809523809523808
+named_entities_per_file,Reddit_12,Reddit_17,38,14,2,50,0.04
+named_entities_per_file,Reddit_12,Reddit_18,38,7,0,45,0.0
+named_entities_per_file,Reddit_12,Reddit_19,38,2,0,40,0.0
+named_entities_per_file,Reddit_12,Reddit_20,38,10,1,47,0.02127659574468085
+named_entities_per_file,Reddit_12,Reddit_21,38,30,0,68,0.0
+named_entities_per_file,Reddit_12,Reddit_22,38,4,0,42,0.0
+named_entities_per_file,Reddit_12,Reddit_23,38,2,0,40,0.0
+named_entities_per_file,Reddit_12,Reddit_24,38,22,1,59,0.01694915254237288
+named_entities_per_file,Reddit_12,Reddit_25,38,4,0,42,0.0
+named_entities_per_file,Reddit_12,Tripadvisor_1,38,54,1,91,0.01098901098901099
+named_entities_per_file,Reddit_12,Tripadvisor_2,38,4,1,41,0.024390243902439025
+named_entities_per_file,Reddit_12,Visiting Berlin_1,38,35,0,73,0.0
+named_entities_per_file,Reddit_12,Visiting Berlin_2,38,1,0,39,0.0
+named_entities_per_file,Reddit_12,Visiting Berlin_3,38,4,3,39,0.07692307692307693
+named_entities_per_file,Reddit_12,Visiting Berlin_4,38,33,0,71,0.0
+named_entities_per_file,Reddit_12,Wikipedia_1,38,165,2,201,0.009950248756218905
+named_entities_per_file,Reddit_12,Wikitravel_1,38,240,0,278,0.0
+named_entities_per_file,Reddit_12,Wikivoyage_1,38,214,2,250,0.008
+named_entities_per_file,Reddit_12,YouTube_1,38,5,0,43,0.0
+named_entities_per_file,Reddit_13,Reddit_14,6,9,0,15,0.0
+named_entities_per_file,Reddit_13,Reddit_15,6,36,0,42,0.0
+named_entities_per_file,Reddit_13,Reddit_16,6,5,0,11,0.0
+named_entities_per_file,Reddit_13,Reddit_17,6,14,0,20,0.0
+named_entities_per_file,Reddit_13,Reddit_18,6,7,0,13,0.0
+named_entities_per_file,Reddit_13,Reddit_19,6,2,0,8,0.0
+named_entities_per_file,Reddit_13,Reddit_20,6,10,0,16,0.0
+named_entities_per_file,Reddit_13,Reddit_21,6,30,0,36,0.0
+named_entities_per_file,Reddit_13,Reddit_22,6,4,0,10,0.0
+named_entities_per_file,Reddit_13,Reddit_23,6,2,0,8,0.0
+named_entities_per_file,Reddit_13,Reddit_24,6,22,1,27,0.037037037037037035
+named_entities_per_file,Reddit_13,Reddit_25,6,4,0,10,0.0
+named_entities_per_file,Reddit_13,Tripadvisor_1,6,54,0,60,0.0
+named_entities_per_file,Reddit_13,Tripadvisor_2,6,4,0,10,0.0
+named_entities_per_file,Reddit_13,Visiting Berlin_1,6,35,0,41,0.0
+named_entities_per_file,Reddit_13,Visiting Berlin_2,6,1,0,7,0.0
+named_entities_per_file,Reddit_13,Visiting Berlin_3,6,4,1,9,0.1111111111111111
+named_entities_per_file,Reddit_13,Visiting Berlin_4,6,33,0,39,0.0
+named_entities_per_file,Reddit_13,Wikipedia_1,6,165,2,169,0.011834319526627219
+named_entities_per_file,Reddit_13,Wikitravel_1,6,240,0,246,0.0
+named_entities_per_file,Reddit_13,Wikivoyage_1,6,214,0,220,0.0
+named_entities_per_file,Reddit_13,YouTube_1,6,5,0,11,0.0
+named_entities_per_file,Reddit_14,Reddit_15,9,36,0,45,0.0
+named_entities_per_file,Reddit_14,Reddit_16,9,5,0,14,0.0
+named_entities_per_file,Reddit_14,Reddit_17,9,14,0,23,0.0
+named_entities_per_file,Reddit_14,Reddit_18,9,7,0,16,0.0
+named_entities_per_file,Reddit_14,Reddit_19,9,2,0,11,0.0
+named_entities_per_file,Reddit_14,Reddit_20,9,10,0,19,0.0
+named_entities_per_file,Reddit_14,Reddit_21,9,30,0,39,0.0
+named_entities_per_file,Reddit_14,Reddit_22,9,4,0,13,0.0
+named_entities_per_file,Reddit_14,Reddit_23,9,2,0,11,0.0
+named_entities_per_file,Reddit_14,Reddit_24,9,22,0,31,0.0
+named_entities_per_file,Reddit_14,Reddit_25,9,4,0,13,0.0
+named_entities_per_file,Reddit_14,Tripadvisor_1,9,54,0,63,0.0
+named_entities_per_file,Reddit_14,Tripadvisor_2,9,4,0,13,0.0
+named_entities_per_file,Reddit_14,Visiting Berlin_1,9,35,0,44,0.0
+named_entities_per_file,Reddit_14,Visiting Berlin_2,9,1,0,10,0.0
+named_entities_per_file,Reddit_14,Visiting Berlin_3,9,4,0,13,0.0
+named_entities_per_file,Reddit_14,Visiting Berlin_4,9,33,0,42,0.0
+named_entities_per_file,Reddit_14,Wikipedia_1,9,165,0,174,0.0
+named_entities_per_file,Reddit_14,Wikitravel_1,9,240,0,249,0.0
+named_entities_per_file,Reddit_14,Wikivoyage_1,9,214,0,223,0.0
+named_entities_per_file,Reddit_14,YouTube_1,9,5,0,14,0.0
+named_entities_per_file,Reddit_15,Reddit_16,36,5,0,41,0.0
+named_entities_per_file,Reddit_15,Reddit_17,36,14,1,49,0.02040816326530612
+named_entities_per_file,Reddit_15,Reddit_18,36,7,0,43,0.0
+named_entities_per_file,Reddit_15,Reddit_19,36,2,0,38,0.0
+named_entities_per_file,Reddit_15,Reddit_20,36,10,1,45,0.022222222222222223
+named_entities_per_file,Reddit_15,Reddit_21,36,30,1,65,0.015384615384615385
+named_entities_per_file,Reddit_15,Reddit_22,36,4,0,40,0.0
+named_entities_per_file,Reddit_15,Reddit_23,36,2,0,38,0.0
+named_entities_per_file,Reddit_15,Reddit_24,36,22,1,57,0.017543859649122806
+named_entities_per_file,Reddit_15,Reddit_25,36,4,0,40,0.0
+named_entities_per_file,Reddit_15,Tripadvisor_1,36,54,2,88,0.022727272727272728
+named_entities_per_file,Reddit_15,Tripadvisor_2,36,4,0,40,0.0
+named_entities_per_file,Reddit_15,Visiting Berlin_1,36,35,1,70,0.014285714285714285
+named_entities_per_file,Reddit_15,Visiting Berlin_2,36,1,0,37,0.0
+named_entities_per_file,Reddit_15,Visiting Berlin_3,36,4,0,40,0.0
+named_entities_per_file,Reddit_15,Visiting Berlin_4,36,33,1,68,0.014705882352941176
+named_entities_per_file,Reddit_15,Wikipedia_1,36,165,6,195,0.03076923076923077
+named_entities_per_file,Reddit_15,Wikitravel_1,36,240,3,273,0.01098901098901099
+named_entities_per_file,Reddit_15,Wikivoyage_1,36,214,4,246,0.016260162601626018
+named_entities_per_file,Reddit_15,YouTube_1,36,5,0,41,0.0
+named_entities_per_file,Reddit_16,Reddit_17,5,14,0,19,0.0
+named_entities_per_file,Reddit_16,Reddit_18,5,7,1,11,0.09090909090909091
+named_entities_per_file,Reddit_16,Reddit_19,5,2,0,7,0.0
+named_entities_per_file,Reddit_16,Reddit_20,5,10,1,14,0.07142857142857142
+named_entities_per_file,Reddit_16,Reddit_21,5,30,1,34,0.029411764705882353
+named_entities_per_file,Reddit_16,Reddit_22,5,4,0,9,0.0
+named_entities_per_file,Reddit_16,Reddit_23,5,2,0,7,0.0
+named_entities_per_file,Reddit_16,Reddit_24,5,22,1,26,0.038461538461538464
+named_entities_per_file,Reddit_16,Reddit_25,5,4,0,9,0.0
+named_entities_per_file,Reddit_16,Tripadvisor_1,5,54,2,57,0.03508771929824561
+named_entities_per_file,Reddit_16,Tripadvisor_2,5,4,1,8,0.125
+named_entities_per_file,Reddit_16,Visiting Berlin_1,5,35,1,39,0.02564102564102564
+named_entities_per_file,Reddit_16,Visiting Berlin_2,5,1,0,6,0.0
+named_entities_per_file,Reddit_16,Visiting Berlin_3,5,4,1,8,0.125
+named_entities_per_file,Reddit_16,Visiting Berlin_4,5,33,0,38,0.0
+named_entities_per_file,Reddit_16,Wikipedia_1,5,165,2,168,0.011904761904761904
+named_entities_per_file,Reddit_16,Wikitravel_1,5,240,1,244,0.004098360655737705
+named_entities_per_file,Reddit_16,Wikivoyage_1,5,214,1,218,0.0045871559633027525
+named_entities_per_file,Reddit_16,YouTube_1,5,5,0,10,0.0
+named_entities_per_file,Reddit_17,Reddit_18,14,7,0,21,0.0
+named_entities_per_file,Reddit_17,Reddit_19,14,2,0,16,0.0
+named_entities_per_file,Reddit_17,Reddit_20,14,10,0,24,0.0
+named_entities_per_file,Reddit_17,Reddit_21,14,30,0,44,0.0
+named_entities_per_file,Reddit_17,Reddit_22,14,4,0,18,0.0
+named_entities_per_file,Reddit_17,Reddit_23,14,2,0,16,0.0
+named_entities_per_file,Reddit_17,Reddit_24,14,22,0,36,0.0
+named_entities_per_file,Reddit_17,Reddit_25,14,4,0,18,0.0
+named_entities_per_file,Reddit_17,Tripadvisor_1,14,54,0,68,0.0
+named_entities_per_file,Reddit_17,Tripadvisor_2,14,4,0,18,0.0
+named_entities_per_file,Reddit_17,Visiting Berlin_1,14,35,0,49,0.0
+named_entities_per_file,Reddit_17,Visiting Berlin_2,14,1,0,15,0.0
+named_entities_per_file,Reddit_17,Visiting Berlin_3,14,4,1,17,0.058823529411764705
+named_entities_per_file,Reddit_17,Visiting Berlin_4,14,33,0,47,0.0
+named_entities_per_file,Reddit_17,Wikipedia_1,14,165,0,179,0.0
+named_entities_per_file,Reddit_17,Wikitravel_1,14,240,0,254,0.0
+named_entities_per_file,Reddit_17,Wikivoyage_1,14,214,1,227,0.004405286343612335
+named_entities_per_file,Reddit_17,YouTube_1,14,5,0,19,0.0
+named_entities_per_file,Reddit_18,Reddit_19,7,2,0,9,0.0
+named_entities_per_file,Reddit_18,Reddit_20,7,10,0,17,0.0
+named_entities_per_file,Reddit_18,Reddit_21,7,30,2,35,0.05714285714285714
+named_entities_per_file,Reddit_18,Reddit_22,7,4,0,11,0.0
+named_entities_per_file,Reddit_18,Reddit_23,7,2,0,9,0.0
+named_entities_per_file,Reddit_18,Reddit_24,7,22,3,26,0.11538461538461539
+named_entities_per_file,Reddit_18,Reddit_25,7,4,0,11,0.0
+named_entities_per_file,Reddit_18,Tripadvisor_1,7,54,2,59,0.03389830508474576
+named_entities_per_file,Reddit_18,Tripadvisor_2,7,4,0,11,0.0
+named_entities_per_file,Reddit_18,Visiting Berlin_1,7,35,1,41,0.024390243902439025
+named_entities_per_file,Reddit_18,Visiting Berlin_2,7,1,0,8,0.0
+named_entities_per_file,Reddit_18,Visiting Berlin_3,7,4,0,11,0.0
+named_entities_per_file,Reddit_18,Visiting Berlin_4,7,33,0,40,0.0
+named_entities_per_file,Reddit_18,Wikipedia_1,7,165,2,170,0.011764705882352941
+named_entities_per_file,Reddit_18,Wikitravel_1,7,240,2,245,0.00816326530612245
+named_entities_per_file,Reddit_18,Wikivoyage_1,7,214,2,219,0.0091324200913242
+named_entities_per_file,Reddit_18,YouTube_1,7,5,0,12,0.0
+named_entities_per_file,Reddit_19,Reddit_20,2,10,0,12,0.0
+named_entities_per_file,Reddit_19,Reddit_21,2,30,0,32,0.0
+named_entities_per_file,Reddit_19,Reddit_22,2,4,0,6,0.0
+named_entities_per_file,Reddit_19,Reddit_23,2,2,0,4,0.0
+named_entities_per_file,Reddit_19,Reddit_24,2,22,0,24,0.0
+named_entities_per_file,Reddit_19,Reddit_25,2,4,0,6,0.0
+named_entities_per_file,Reddit_19,Tripadvisor_1,2,54,0,56,0.0
+named_entities_per_file,Reddit_19,Tripadvisor_2,2,4,0,6,0.0
+named_entities_per_file,Reddit_19,Visiting Berlin_1,2,35,1,36,0.027777777777777776
+named_entities_per_file,Reddit_19,Visiting Berlin_2,2,1,0,3,0.0
+named_entities_per_file,Reddit_19,Visiting Berlin_3,2,4,0,6,0.0
+named_entities_per_file,Reddit_19,Visiting Berlin_4,2,33,0,35,0.0
+named_entities_per_file,Reddit_19,Wikipedia_1,2,165,1,166,0.006024096385542169
+named_entities_per_file,Reddit_19,Wikitravel_1,2,240,1,241,0.004149377593360996
+named_entities_per_file,Reddit_19,Wikivoyage_1,2,214,0,216,0.0
+named_entities_per_file,Reddit_19,YouTube_1,2,5,0,7,0.0
+named_entities_per_file,Reddit_20,Reddit_21,10,30,1,39,0.02564102564102564
+named_entities_per_file,Reddit_20,Reddit_22,10,4,0,14,0.0
+named_entities_per_file,Reddit_20,Reddit_23,10,2,0,12,0.0
+named_entities_per_file,Reddit_20,Reddit_24,10,22,1,31,0.03225806451612903
+named_entities_per_file,Reddit_20,Reddit_25,10,4,0,14,0.0
+named_entities_per_file,Reddit_20,Tripadvisor_1,10,54,1,63,0.015873015873015872
+named_entities_per_file,Reddit_20,Tripadvisor_2,10,4,1,13,0.07692307692307693
+named_entities_per_file,Reddit_20,Visiting Berlin_1,10,35,0,45,0.0
+named_entities_per_file,Reddit_20,Visiting Berlin_2,10,1,0,11,0.0
+named_entities_per_file,Reddit_20,Visiting Berlin_3,10,4,1,13,0.07692307692307693
+named_entities_per_file,Reddit_20,Visiting Berlin_4,10,33,0,43,0.0
+named_entities_per_file,Reddit_20,Wikipedia_1,10,165,2,173,0.011560693641618497
+named_entities_per_file,Reddit_20,Wikitravel_1,10,240,1,249,0.004016064257028112
+named_entities_per_file,Reddit_20,Wikivoyage_1,10,214,1,223,0.004484304932735426
+named_entities_per_file,Reddit_20,YouTube_1,10,5,0,15,0.0
+named_entities_per_file,Reddit_21,Reddit_22,30,4,0,34,0.0
+named_entities_per_file,Reddit_21,Reddit_23,30,2,0,32,0.0
+named_entities_per_file,Reddit_21,Reddit_24,30,22,3,49,0.061224489795918366
+named_entities_per_file,Reddit_21,Reddit_25,30,4,0,34,0.0
+named_entities_per_file,Reddit_21,Tripadvisor_1,30,54,5,79,0.06329113924050633
+named_entities_per_file,Reddit_21,Tripadvisor_2,30,4,0,34,0.0
+named_entities_per_file,Reddit_21,Visiting Berlin_1,30,35,5,60,0.08333333333333333
+named_entities_per_file,Reddit_21,Visiting Berlin_2,30,1,0,31,0.0
+named_entities_per_file,Reddit_21,Visiting Berlin_3,30,4,0,34,0.0
+named_entities_per_file,Reddit_21,Visiting Berlin_4,30,33,2,61,0.03278688524590164
+named_entities_per_file,Reddit_21,Wikipedia_1,30,165,6,189,0.031746031746031744
+named_entities_per_file,Reddit_21,Wikitravel_1,30,240,10,260,0.038461538461538464
+named_entities_per_file,Reddit_21,Wikivoyage_1,30,214,5,239,0.02092050209205021
+named_entities_per_file,Reddit_21,YouTube_1,30,5,0,35,0.0
+named_entities_per_file,Reddit_22,Reddit_23,4,2,1,5,0.2
+named_entities_per_file,Reddit_22,Reddit_24,4,22,0,26,0.0
+named_entities_per_file,Reddit_22,Reddit_25,4,4,0,8,0.0
+named_entities_per_file,Reddit_22,Tripadvisor_1,4,54,0,58,0.0
+named_entities_per_file,Reddit_22,Tripadvisor_2,4,4,0,8,0.0
+named_entities_per_file,Reddit_22,Visiting Berlin_1,4,35,0,39,0.0
+named_entities_per_file,Reddit_22,Visiting Berlin_2,4,1,0,5,0.0
+named_entities_per_file,Reddit_22,Visiting Berlin_3,4,4,0,8,0.0
+named_entities_per_file,Reddit_22,Visiting Berlin_4,4,33,0,37,0.0
+named_entities_per_file,Reddit_22,Wikipedia_1,4,165,0,169,0.0
+named_entities_per_file,Reddit_22,Wikitravel_1,4,240,0,244,0.0
+named_entities_per_file,Reddit_22,Wikivoyage_1,4,214,0,218,0.0
+named_entities_per_file,Reddit_22,YouTube_1,4,5,0,9,0.0
+named_entities_per_file,Reddit_23,Reddit_24,2,22,0,24,0.0
+named_entities_per_file,Reddit_23,Reddit_25,2,4,0,6,0.0
+named_entities_per_file,Reddit_23,Tripadvisor_1,2,54,0,56,0.0
+named_entities_per_file,Reddit_23,Tripadvisor_2,2,4,0,6,0.0
+named_entities_per_file,Reddit_23,Visiting Berlin_1,2,35,0,37,0.0
+named_entities_per_file,Reddit_23,Visiting Berlin_2,2,1,0,3,0.0
+named_entities_per_file,Reddit_23,Visiting Berlin_3,2,4,0,6,0.0
+named_entities_per_file,Reddit_23,Visiting Berlin_4,2,33,0,35,0.0
+named_entities_per_file,Reddit_23,Wikipedia_1,2,165,0,167,0.0
+named_entities_per_file,Reddit_23,Wikitravel_1,2,240,0,242,0.0
+named_entities_per_file,Reddit_23,Wikivoyage_1,2,214,0,216,0.0
+named_entities_per_file,Reddit_23,YouTube_1,2,5,0,7,0.0
+named_entities_per_file,Reddit_24,Reddit_25,22,4,0,26,0.0
+named_entities_per_file,Reddit_24,Tripadvisor_1,22,54,2,74,0.02702702702702703
+named_entities_per_file,Reddit_24,Tripadvisor_2,22,4,0,26,0.0
+named_entities_per_file,Reddit_24,Visiting Berlin_1,22,35,1,56,0.017857142857142856
+named_entities_per_file,Reddit_24,Visiting Berlin_2,22,1,0,23,0.0
+named_entities_per_file,Reddit_24,Visiting Berlin_3,22,4,0,26,0.0
+named_entities_per_file,Reddit_24,Visiting Berlin_4,22,33,0,55,0.0
+named_entities_per_file,Reddit_24,Wikipedia_1,22,165,4,183,0.02185792349726776
+named_entities_per_file,Reddit_24,Wikitravel_1,22,240,4,258,0.015503875968992248
+named_entities_per_file,Reddit_24,Wikivoyage_1,22,214,4,232,0.017241379310344827
+named_entities_per_file,Reddit_24,YouTube_1,22,5,0,27,0.0
+named_entities_per_file,Reddit_25,Tripadvisor_1,4,54,0,58,0.0
+named_entities_per_file,Reddit_25,Tripadvisor_2,4,4,0,8,0.0
+named_entities_per_file,Reddit_25,Visiting Berlin_1,4,35,0,39,0.0
+named_entities_per_file,Reddit_25,Visiting Berlin_2,4,1,0,5,0.0
+named_entities_per_file,Reddit_25,Visiting Berlin_3,4,4,0,8,0.0
+named_entities_per_file,Reddit_25,Visiting Berlin_4,4,33,0,37,0.0
+named_entities_per_file,Reddit_25,Wikipedia_1,4,165,0,169,0.0
+named_entities_per_file,Reddit_25,Wikitravel_1,4,240,0,244,0.0
+named_entities_per_file,Reddit_25,Wikivoyage_1,4,214,0,218,0.0
+named_entities_per_file,Reddit_25,YouTube_1,4,5,0,9,0.0
+named_entities_per_file,Tripadvisor_1,Tripadvisor_2,54,4,2,56,0.03571428571428571
+named_entities_per_file,Tripadvisor_1,Visiting Berlin_1,54,35,9,80,0.1125
+named_entities_per_file,Tripadvisor_1,Visiting Berlin_2,54,1,0,55,0.0
+named_entities_per_file,Tripadvisor_1,Visiting Berlin_3,54,4,1,57,0.017543859649122806
+named_entities_per_file,Tripadvisor_1,Visiting Berlin_4,54,33,8,79,0.10126582278481013
+named_entities_per_file,Tripadvisor_1,Wikipedia_1,54,165,11,208,0.052884615384615384
+named_entities_per_file,Tripadvisor_1,Wikitravel_1,54,240,10,284,0.035211267605633804
+named_entities_per_file,Tripadvisor_1,Wikivoyage_1,54,214,8,260,0.03076923076923077
+named_entities_per_file,Tripadvisor_1,YouTube_1,54,5,0,59,0.0
+named_entities_per_file,Tripadvisor_2,Visiting Berlin_1,4,35,0,39,0.0
+named_entities_per_file,Tripadvisor_2,Visiting Berlin_2,4,1,0,5,0.0
+named_entities_per_file,Tripadvisor_2,Visiting Berlin_3,4,4,1,7,0.14285714285714285
+named_entities_per_file,Tripadvisor_2,Visiting Berlin_4,4,33,0,37,0.0
+named_entities_per_file,Tripadvisor_2,Wikipedia_1,4,165,1,168,0.005952380952380952
+named_entities_per_file,Tripadvisor_2,Wikitravel_1,4,240,1,243,0.00411522633744856
+named_entities_per_file,Tripadvisor_2,Wikivoyage_1,4,214,0,218,0.0
+named_entities_per_file,Tripadvisor_2,YouTube_1,4,5,0,9,0.0
+named_entities_per_file,Visiting Berlin_1,Visiting Berlin_2,35,1,0,36,0.0
+named_entities_per_file,Visiting Berlin_1,Visiting Berlin_3,35,4,0,39,0.0
+named_entities_per_file,Visiting Berlin_1,Visiting Berlin_4,35,33,6,62,0.0967741935483871
+named_entities_per_file,Visiting Berlin_1,Wikipedia_1,35,165,9,191,0.04712041884816754
+named_entities_per_file,Visiting Berlin_1,Wikitravel_1,35,240,9,266,0.03383458646616541
+named_entities_per_file,Visiting Berlin_1,Wikivoyage_1,35,214,6,243,0.024691358024691357
+named_entities_per_file,Visiting Berlin_1,YouTube_1,35,5,0,40,0.0
+named_entities_per_file,Visiting Berlin_2,Visiting Berlin_3,1,4,0,5,0.0
+named_entities_per_file,Visiting Berlin_2,Visiting Berlin_4,1,33,0,34,0.0
+named_entities_per_file,Visiting Berlin_2,Wikipedia_1,1,165,0,166,0.0
+named_entities_per_file,Visiting Berlin_2,Wikitravel_1,1,240,0,241,0.0
+named_entities_per_file,Visiting Berlin_2,Wikivoyage_1,1,214,0,215,0.0
+named_entities_per_file,Visiting Berlin_2,YouTube_1,1,5,0,6,0.0
+named_entities_per_file,Visiting Berlin_3,Visiting Berlin_4,4,33,0,37,0.0
+named_entities_per_file,Visiting Berlin_3,Wikipedia_1,4,165,2,167,0.011976047904191617
+named_entities_per_file,Visiting Berlin_3,Wikitravel_1,4,240,0,244,0.0
+named_entities_per_file,Visiting Berlin_3,Wikivoyage_1,4,214,0,218,0.0
+named_entities_per_file,Visiting Berlin_3,YouTube_1,4,5,0,9,0.0
+named_entities_per_file,Visiting Berlin_4,Wikipedia_1,33,165,11,187,0.058823529411764705
+named_entities_per_file,Visiting Berlin_4,Wikitravel_1,33,240,9,264,0.03409090909090909
+named_entities_per_file,Visiting Berlin_4,Wikivoyage_1,33,214,6,241,0.024896265560165973
+named_entities_per_file,Visiting Berlin_4,YouTube_1,33,5,0,38,0.0
+named_entities_per_file,Wikipedia_1,Wikitravel_1,165,240,36,369,0.0975609756097561
+named_entities_per_file,Wikipedia_1,Wikivoyage_1,165,214,27,352,0.07670454545454546
+named_entities_per_file,Wikipedia_1,YouTube_1,165,5,0,170,0.0
+named_entities_per_file,Wikitravel_1,Wikivoyage_1,240,214,63,391,0.16112531969309463
+named_entities_per_file,Wikitravel_1,YouTube_1,240,5,0,245,0.0
+named_entities_per_file,Wikivoyage_1,YouTube_1,214,5,0,219,0.0
