@@ -1,4 +1,4 @@
-# CapstoneProject2026-Berlin-Germany
+# Capstone Project 2026 - Berlin-Germany
 Repository for the city Berlin, Germany as part of the Capstone Project 2026 at the University of Vienna.  
 
 Author: Nelly Dorrmann
