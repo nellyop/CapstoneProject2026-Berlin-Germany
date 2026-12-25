@@ -30,7 +30,7 @@ The data and results are structured in the following way:
   - extracted_entities (cleaned and normalised)
   - entitiy_count
 
-- Human Data
+- Human Data (Excel File) with following columns:
   - source_file (File Name)
   - detected_source (Website)
   - description (in case of long texts split into multiple columns named description_part_2   etc.)
@@ -40,7 +40,7 @@ The data and results are structured in the following way:
   - num_places
   - extracted_entities
   - entity_count
-  - heatmap_label 
+  - heatmap_label (to link file to heatmap name)
 
 
 ##### Results 
