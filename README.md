@@ -6,7 +6,7 @@ Author: Nelly Dorrmann
 Date: 17.12.2026
 
 ## Description
-The project includes AI generated content about perceptions of the city Berlin from different perspectives. The perspectives as well as different models and configurations are compared with each other regarding semantic and spatial signatures. The same procedure is applied to human written data that was sourced from various websites such as encyclopedias, travel guides and chat forums. 
+The project includes AI generated content about perceptions of the city Berlin from 16 different perspectives. 18 different model configurations were tested by using five different models (GPT-5.5, Claude Opus 4.8, Gemini 3.5 Flash, Mistral Large 3 and Sonar Reasoning Pro) as well as changing temperature or reasoning effort. The perspectives as well as different models and configurations are compared with each other regarding semantic and spatial signatures. The same procedure is applied to human written data that was sourced from various websites such as encyclopedias, travel guides and chat forums. 
 The generated outputs are then compared with the human data to gather insight on their similarities and discrepancies regarding the content of the texts as well as the geographic place names and named entities. 
 
 The texts processing and output generation were done in Jupyter Notebook with Python. 
