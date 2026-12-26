@@ -17,7 +17,9 @@ The repository includes the LLM data (generated in October/November 2026) and th
 ## 3. Structure 
 The data and results are structured in the following way:
 
-#### Data
+### Data
+
+**LLM**
 - LLM Data (Excel File) with one sheet per model including following columns:
   - temperature
   - reasoning effort
@@ -30,9 +32,14 @@ The data and results are structured in the following way:
   - extracted_entities (cleaned and normalised)
   - entitiy_count
 
-- Human Data (Excel File) with following columns:
-  - source_file (File Name)
-  - detected_source (Website)
+- Jaccard (2 CSV files)
+  - Place Names
+  - Named Entities
+
+**Human**
+- Human Data (Excel file) with following columns:
+  - source_file (file Name)
+  - detected_source (website)
   - description (in case of long texts split into multiple columns named description_part_2   etc.)
   - places
   - normalized_places
@@ -41,9 +48,15 @@ The data and results are structured in the following way:
   - extracted_entities
   - entity_count
   - heatmap_label (to link file to heatmap name)
+  
+- Jaccard (2 CSV files)
+  - Place Names
+  - Named Entities
 
+**LLM - Human**
+- AI-Human Alignment Summary (Cosine & Jaccard) (1 CSV file)
 
-#### Results 
+### Results 
 - spatial signature (112 LLM KDE maps, 41 human KDE maps)
 - semantic signature
   - LLM (18 cross_perspective_jaccard_index bar charts, 18 cross_perspective_cosine similarity heatmaps, 16 cross_configuration_cosine      similarity heatmaps)
