@@ -9,7 +9,7 @@ Date: 17.12.2026
 The project includes AI generated content about perceptions of the city Berlin from 16 different perspectives. 18 different model configurations were tested by using five different models (GPT-5.5, Claude Opus 4.8, Gemini 3.5 Flash, Mistral Large 3 and Sonar Reasoning Pro) as well as changing temperature or reasoning effort. The perspectives as well as different models and configurations are compared with each other regarding semantic and spatial signatures. The same procedure is applied to human written data that was sourced from various websites such as encyclopedias, travel guides and chat forums. 
 The generated outputs are then compared with the human data to gather insight on their similarities and discrepancies regarding the content of the texts as well as the geographic place names and named entities. 
 
-The texts processing and output generation were done in Jupyter Notebook with Python. 
+The text processing and output generation were done in Jupyter Notebook with Python. 
 
 ## 2. Data
 The repository includes the LLM data (generated in October/November 2026) and the human written website texts (last accessed November 2026) as excel files and the results as .png (underlying data is provided as .csv)
@@ -34,7 +34,7 @@ The data and results are structured in the following way:
 
 **Human**
 - Human Data (human_berlin_descriptions_geocoded_cleaned_NEE_clean.xlsx) with following columns:
-  - source_file (file Name)
+  - source_file (file name)
   - detected_source (website)
   - description (in case of long texts split into multiple columns named description_part_2   etc.)
   - places
@@ -65,7 +65,7 @@ The data and results are structured in the following way:
     - Cross-Configuration Cosine Similarity
       - 16 cross_configuration_cosine similarity heatmaps
       - Matrices
-        - 16 CSV Matrices (one per perspectice)
+        - 16 CSV Matrices (one per perspective)
   - human 
     - 1 jaccard index place names
     - 1 jaccard index named entities
@@ -77,7 +77,7 @@ The data and results are structured in the following way:
     - 16 cosine_similarity heatmaps
     - Matrices
       - AI-Human Alignment Summary (Cosine & Jaccard) (1 CSV file)
-      - 16 CSV Matrices (one per perspectice)
+      - 16 CSV Matrices (one per perspective)
   - human - human 
     - 1 cosine similarity heatmap
     - 1 cosine similarity matrix
