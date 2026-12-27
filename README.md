@@ -20,7 +20,7 @@ The data and results are structured in the following way:
 ### Data
 
 **LLM**
-- LLM Data (Excel File) with one sheet per model including following columns:
+- LLM Data (city_llm_generated_descriptions_geocoded_NEE_clean.xlsx) with one sheet per model including following columns:
   - temperature
   - reasoning effort
   - description
@@ -33,7 +33,7 @@ The data and results are structured in the following way:
   - entity_count
 
 **Human**
-- Human Data (Excel file) with following columns:
+- Human Data (human_berlin_descriptions_geocoded_cleaned_NEE_clean.xlsx) with following columns:
   - source_file (file Name)
   - detected_source (website)
   - description (in case of long texts split into multiple columns named description_part_2   etc.)
