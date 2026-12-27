@@ -12,7 +12,7 @@ The generated outputs are then compared with the human data to gather insight on
 The texts processing and output generation were done in Jupyter Notebook with Python. 
 
 ## 2. Data
-The repository includes the LLM data (generated in October/November 2026) and the human written websites (last accessed November 2026) as excel files and the results as .png.
+The repository includes the LLM data (generated in October/November 2026) and the human written website texts (last accessed November 2026) as excel files and the results as .png (underlying data is provided as .csv)
 
 ## 3. Structure 
 The data and results are structured in the following way:
@@ -30,11 +30,7 @@ The data and results are structured in the following way:
   - geocoded_places (cleaned and normalised)
   - num_places (after cleaning/normalisation)
   - extracted_entities (cleaned and normalised)
-  - entitiy_count
-
-- Jaccard (2 CSV files)
-  - Place Names
-  - Named Entities
+  - entity_count
 
 **Human**
 - Human Data (Excel file) with following columns:
@@ -49,20 +45,46 @@ The data and results are structured in the following way:
   - entity_count
   - heatmap_label (to link file to heatmap name)
   
-- Jaccard (2 CSV files)
-  - Place Names
-  - Named Entities
-
-**LLM - Human**
-- AI-Human Alignment Summary (Cosine & Jaccard) (1 CSV file)
-
 ### Results 
-- spatial signature (112 LLM KDE maps, 41 human KDE maps)
-- semantic signature
-  - LLM (18 cross_perspective_jaccard_index bar charts, 18 cross_perspective_cosine similarity heatmaps, 16 cross_configuration_cosine      similarity heatmaps)
-  - human (1 jaccard index place names, 1 jaccard index named entities)
-  - LLM - human (32 jaccard_index heatmaps (16 place names + 16 named entities), 16 cosine_similarity heatmaps)
-  - human - human (1 cosine similarity heatmap)
+- **spatial signature**
+  - LLM
+    - 112 LLM KDE maps
+  - Human
+    - 41 human KDE maps
+- **semantic signature**
+  - LLM 
+    - Cross-Perspective Jaccard Index
+      - 18 cross_perspective_jaccard_index bar charts
+      - Results Table
+        - 1 Jaccard Index Place Names (CSV)
+        - 1 Jaccard Index Named Entities (CSV)
+    - Cross-Perspective Cosine Similarity
+      - 18 cross_perspective_cosine similarity heatmaps
+      - Matrices
+        - 18 CSV Matrices (one per configuration)
+    - Cross-Configuration Cosine Similarity
+      - 16 cross_configuration_cosine similarity heatmaps
+      - Matrices
+        - 16 CSV Matrices (one per perspectice)
+  - human 
+    - 1 jaccard index place names
+    - 1 jaccard index named entities
+    - Matrices
+      - 1 Jaccard Place Names Matrix, 1 Jaccard Pairwise Comparison
+      - 1 Jaccard Named Entities Matrix, 1 Jaccard Pairwise Comparison
+  - LLM - human 
+    - 32 jaccard_index heatmaps (16 place names + 16 named entities)
+    - 16 cosine_similarity heatmaps
+    - Matrices
+      - AI-Human Alignment Summary (Cosine & Jaccard) (1 CSV file)
+      - 16 CSV Matrices (one per perspectice)
+  - human - human 
+    - 1 cosine similarity heatmap
+    - 1 cosine similarity matrix
 
+## 4. Methodology & Reuse Notes
+- **Semantic similarity:** Full-text embeddings generated with `text-embedding-3-large`; pairwise cosine similarity saved as CSV matrices.
+
+- **Spatial & entity overlap:** Jaccard similarity on cleaned/normalized place names and named entities; KDE maps use per-map scaling (`0` to local max), so compare legend ranges alongside patterns.
 
 
